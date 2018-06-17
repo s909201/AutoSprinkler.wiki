@@ -12,9 +12,12 @@ sprinkler runs twice in one day. so we can set their actuation start time and sp
 5. Sprinkle Time - set sprinkling duration
 
 # SW Environment
+
 Compiler: Arduino IDE v1.8.5
 
-Coding IDE: Visual Studio Code v.124.0
+Coding IDE: Visual Studio Code v.1.24.0
+
+# SW Packages:
 
 
 # Hardware information:
