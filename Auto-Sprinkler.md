@@ -27,7 +27,7 @@ DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=7
 
 # Hardware Snap:
 
-![Arduino UNO R3](https://a.rimg.com.tw/s2/5/4e/ae/21444581576366_910_m.jpg)
+![Arduino UNO R3](https://1.bp.blogspot.com/-MdXBNJGPiUQ/WsG77v79mVI/AAAAAAAAMGM/lg7zbrOWqpg9XzH0eufiBjoX9Io1bYpzwCLcBGAs/s400/21443540638033_923.jpg)
 
 ![5V Relay](https://a.rimg.com.tw/s2/4/13/90/21544933817232_452_m.jpg)
 
