@@ -1,5 +1,20 @@
 Welcome to the AutoSprinkler wiki!
 
+# Design Concept
+using 16x2 LCM as display, developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
+sprinkler runs twice in one day. so we can set their actuation start time and sprinkling duration.
+
+## Mode
+1. Normal
+2. Set Current Time -
+3. Set T1 time - T1 means 1st sprinkling time
+4. Set T2 time - T2 means 2nd sprinkling time
+5. Sprinkle Time - set sprinkling duration
+
+# SW Environment
+## Compiler: Arduino IDE v1.8.5
+## Coding IDE: Visual Studio Code
+
 # Hardware information:
 
 ![Arduino UNO R3](https://a.rimg.com.tw/s2/5/4e/ae/21444581576366_910_m.jpg)
