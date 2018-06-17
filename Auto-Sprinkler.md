@@ -13,7 +13,9 @@ sprinkler runs twice in one day. so we can set their actuation start time and sp
 
 # SW Environment
 Compiler: Arduino IDE v1.8.5
+
 Coding IDE: Visual Studio Code v.124.0
+
 
 # Hardware information:
 
