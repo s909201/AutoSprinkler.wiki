@@ -18,9 +18,10 @@ Compiler: Arduino IDE v1.8.5
 Coding IDE: Visual Studio Code v.1.24.0
 
 # SW Packages:
+DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
+16x2 LCM : 
 
-
-# Hardware information:
+# Hardware Snap:
 
 ![Arduino UNO R3](https://a.rimg.com.tw/s2/5/4e/ae/21444581576366_910_m.jpg)
 
