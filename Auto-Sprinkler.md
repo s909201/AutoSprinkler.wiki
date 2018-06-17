@@ -1,5 +1,3 @@
-Welcome to the AutoSprinkler wiki!
-
 # Design Concept
 Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
 Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shoes the clock information.
