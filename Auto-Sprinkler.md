@@ -1,8 +1,8 @@
 Welcome to the AutoSprinkler wiki!
 
 # Design Concept
-using 16x2 LCM as display, developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
-sprinkler runs twice in one day. so we can set their actuation start time and sprinkling duration.
+Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
+Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shoes the clock information.
 
 ## Mode
 1. Normal
@@ -17,11 +17,13 @@ Compiler: Arduino IDE v1.8.5
 
 Coding IDE: Visual Studio Code v.1.24.0
 
+
 # SW Packages:
 
 DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
 
 16x2 LCM : [Arduino 1602 LCD shield with keypad](https://www.hobbyist.co.nz/?q=16x2-arduino-lcd-shield)
+
 
 # Hardware Snap:
 
