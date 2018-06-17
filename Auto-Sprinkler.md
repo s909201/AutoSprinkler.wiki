@@ -18,8 +18,10 @@ Compiler: Arduino IDE v1.8.5
 Coding IDE: Visual Studio Code v.1.24.0
 
 # SW Packages:
+
 DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
-16x2 LCM : 
+
+16x2 LCM : [Arduino 1602 LCD shield with keypad](https://www.hobbyist.co.nz/?q=16x2-arduino-lcd-shield)
 
 # Hardware Snap:
 
@@ -27,7 +29,7 @@ DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=7
 
 ![5V Relay](https://a.rimg.com.tw/s2/4/13/90/21544933817232_452_m.jpg)
 
-![16x2 LCM](https://a.rimg.com.tw/s1/b/9a/9f/21516060481183_569_m.jpg)
+![16x2 LCM](https://www.hobbyist.co.nz/sites/default/files/LCDShield.jpg)
 
 ![DS3231 RTC IC (I2C)](https://a.rimg.com.tw/s2/d/29/0c/21446709651724_974_m.jpg)
 
