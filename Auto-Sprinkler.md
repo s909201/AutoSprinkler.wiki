@@ -3,11 +3,15 @@ Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and g
 Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shows the clock information.
 
 # Mode
-1. Normal
-2. Set Current Time -
-3. Set T1 time - T1 means 1st sprinkling time
-4. Set T2 time - T2 means 2nd sprinkling time
-5. Sprinkle Time - set sprinkling duration
+- 1. Normal
+
+- 2. Set Current Time
+
+- 3. Set T1 time - T1 means 1st sprinkling time
+
+- 4. Set T2 time - T2 means 2nd sprinkling time
+
+- 5. Sprinkle Time - set sprinkling duration
 
 # SW Environment
 
