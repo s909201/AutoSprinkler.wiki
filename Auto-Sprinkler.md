@@ -13,14 +13,14 @@ Sprinkler runs twice at one day. Their actuation start time and sprinkling durat
 
 - 5: Sprinkle Time - set sprinkling duration
 
-# SW Environment
+# Software Environment
 
 - Compiler: Arduino IDE v1.8.5
 
 - Coding IDE: Visual Studio Code v.1.24.0
 
 
-# SW Packages:
+# Software Packages:
 
 - DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
 
@@ -34,6 +34,7 @@ Sprinkler runs twice at one day. Their actuation start time and sprinkling durat
 
 - Relay : D3(pin 3)
 
+------
 # Hardware Snap:
 
 ![Arduino UNO R3](https://1.bp.blogspot.com/-MdXBNJGPiUQ/WsG77v79mVI/AAAAAAAAMGM/lg7zbrOWqpg9XzH0eufiBjoX9Io1bYpzwCLcBGAs/s400/21443540638033_923.jpg)
