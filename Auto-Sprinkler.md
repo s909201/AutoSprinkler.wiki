@@ -1,4 +1,4 @@
-# Design Concept
+# Abstract
 Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
 Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shows the clock information.
 
@@ -22,6 +22,19 @@ DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=7
 
 16x2 LCM : [Arduino 1602 LCD shield with keypad](https://www.hobbyist.co.nz/?q=16x2-arduino-lcd-shield)
 
+# Hardware Pin Define
+
+## LCM 
+
+A0(Button), D4, D5, D6, D7, D8, D9, D10
+
+## DS3231
+
+A5(SCL), A4(SDA)
+
+## Relay
+
+D3(pin 3)
 
 # Hardware Snap:
 
