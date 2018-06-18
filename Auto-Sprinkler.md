@@ -3,42 +3,36 @@ Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and g
 Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shows the clock information.
 
 # Mode
--1. Normal
+- 1: Normal
 
--2. Set Current Time
+- 2: Set Current Time
 
--3. Set T1 time - T1 means 1st sprinkling time
+- 3: Set T1 time - T1 means 1st sprinkling time
 
--4. Set T2 time - T2 means 2nd sprinkling time
+- 4: Set T2 time - T2 means 2nd sprinkling time
 
--5. Sprinkle Time - set sprinkling duration
+- 5: Sprinkle Time - set sprinkling duration
 
 # SW Environment
 
-Compiler: Arduino IDE v1.8.5
+- Compiler: Arduino IDE v1.8.5
 
-Coding IDE: Visual Studio Code v.1.24.0
+- Coding IDE: Visual Studio Code v.1.24.0
 
 
 # SW Packages:
 
-DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
+- DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
 
-16x2 LCM : [Arduino 1602 LCD shield with keypad](https://www.hobbyist.co.nz/?q=16x2-arduino-lcd-shield)
+- 16x2 LCM : [Arduino 1602 LCD shield with keypad](https://www.hobbyist.co.nz/?q=16x2-arduino-lcd-shield)
 
 # Hardware Pin Define
 
-### LCM 
+- LCM : A0(Button), D4, D5, D6, D7, D8, D9, D10
 
-A0(Button), D4, D5, D6, D7, D8, D9, D10
+- DS3231 : A5(SCL), A4(SDA)
 
-### DS3231
-
-A5(SCL), A4(SDA)
-
-### Relay
-
-D3(pin 3)
+- Relay : D3(pin 3)
 
 # Hardware Snap:
 
