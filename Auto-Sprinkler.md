@@ -20,7 +20,7 @@ Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and g
 - Coding IDE: Visual Studio Code v.1.24.0
 
 
-# Software Packages:
+# Used Software Packages:
 
 - DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=73)
 
