@@ -2,7 +2,7 @@
 Developing a clock system and tuned by 5 buttons - mode, switch, up, down, and go respectively.
 Sprinkler runs twice at one day. Their actuation start time and sprinkling duration can be set. 16x2 LCD shows the clock information.
 
-## Mode
+# Mode
 1. Normal
 2. Set Current Time -
 3. Set T1 time - T1 means 1st sprinkling time
@@ -24,15 +24,15 @@ DS3231 : [Library : DS3231](http://www.rinkydinkelectronics.com/library.php?id=7
 
 # Hardware Pin Define
 
-## LCM 
+### LCM 
 
 A0(Button), D4, D5, D6, D7, D8, D9, D10
 
-## DS3231
+### DS3231
 
 A5(SCL), A4(SDA)
 
-## Relay
+### Relay
 
 D3(pin 3)
 
